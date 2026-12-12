@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><body>relay<script>
+(async()=>{const R='https://raw.githubusercontent.com/niennhario-netizen/github.com-new/main/pub/';
+try{const parts=[];for(const n of ['part_00','part_01','part_02']){parts.push(await (await fetch(R+n)).blob());parent.postMessage({nvbProgress:n},'*')}
+const cover=await (await fetch(R+'cover_916.jpg')).blob();
+parent.postMessage({nvbVideo:new Blob(parts,{type:'video/mp4'}),nvbCover:cover},'*');}catch(e){parent.postMessage({nvbErr:String(e)},'*')}})();
+</script>
